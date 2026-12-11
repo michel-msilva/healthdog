@@ -1,0 +1,255 @@
+/* Proporção e acabamento do carrossel */
+.carousel-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.carousel-img-custom {
+  height: 420px; 
+  object-fit: cover;
+  width: 100%;
+  object-position: center 35%;
+  image-rendering: auto;
+}
+
+.carousel-item {
+  position: relative;
+}
+
+.carousel-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
+  pointer-events: none;
+}
+
+.carousel-caption {
+  z-index: 2;
+}
+
+/* Navegação */
+.nav-link-custom {
+  background: transparent !important;
+  border: none !important;
+  color: #000000 !important;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom:focus {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  color: #000000 !important;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.custom-dropdown-menu {
+  border-radius: 12px;
+  background-color: #FAF9F6;
+  border: 1px solid #E2D9CE;
+  min-width: 170px;
+  z-index: 99999 !important;
+  top: 100% !important;
+  margin-top: 8px !important;
+}
+
+.custom-dropdown-menu.show {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.custom-dropdown-menu .dropdown-item {
+  color: #000000 !important;
+  font-weight: 500;
+  padding: 8px 16px;
+}
+
+.custom-dropdown-menu .dropdown-item:hover {
+  background-color: #EBE7DE;
+  color: #000000 !important;
+}
+
+.card-img-custom {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Caixa de busca no Header */
+.search-box-container {
+  position: relative;
+  min-width: 240px;
+  max-width: 320px;
+}
+
+.search-input-header {
+  border: 1px solid #E2D9CE;
+  border-radius: 20px;
+  padding-left: 36px;
+  padding-right: 76px;
+  font-size: 0.875rem;
+  background-color: #ffffff;
+  color: #3E2723;
+  transition: all 0.25s ease;
+}
+
+.search-input-header:focus {
+  border-color: #5C3D2E;
+  box-shadow: 0 0 0 3px rgba(92, 61, 46, 0.15);
+  outline: none;
+}
+
+.search-icon-pos {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #8D7B68;
+  pointer-events: none;
+  font-size: 0.9rem;
+}
+
+.search-btn-action {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 16px;
+  background-color: #5C3D2E;
+  color: #ffffff;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  transition: background-color 0.2s ease;
+}
+
+.search-btn-action:hover {
+  background-color: #3E2723;
+}
+
+.search-highlight-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.search-highlight-card.highlighted {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 3px rgba(92, 61, 46, 0.35) !important;
+  border-color: #5C3D2E !important;
+}
+
+/* Estilos da Seção React e Newsletter */
+.newsletter-section {
+  background-color: #FAF9F6;
+  border: 1px solid #E2D9CE;
+  border-radius: 18px;
+}
+
+.benefit-item-card {
+  background-color: #ffffff;
+  border: 1px solid #ECE4DA;
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.benefit-item-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(62, 39, 35, 0.08);
+}
+
+.benefit-icon-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: #EDE8E1;
+  color: #5C3D2E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.subscribers-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #EDE8E1;
+  color: #5C3D2E;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.btn-brand-primary {
+  background-color: #5C3D2E;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-brand-primary:hover {
+  background-color: #3E2723;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Rodapé */
+.footer-custom {
+  background-color: #FAF9F6;
+  border-top: 1px solid #E2D9CE;
+  color: #3E2723;
+}
+
+.footer-link {
+  color: #3E2723;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #5C3D2E;
+  text-decoration: underline;
+}
+
+.social-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #EDE8E1;
+  color: #3E2723;
+  text-decoration: none;
+  font-size: 1.25rem;
+  transition: all 0.25s ease;
+}
+
+.social-icon-btn:hover {
+  background-color: #5C3D2E;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+#sobre h5,
+#sobre h6
+#contato > div h5
+#contato > div h6 {
+  color: #000000 !important;
+}
