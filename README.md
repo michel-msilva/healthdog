@@ -1,4 +1,6 @@
-# 🐾 Health Dog — Cuidado, Saúde e Bem-Estar Canino
+# 🐾 Health Dog — Cuidado, Saúde e Bem-Estar Canino 
+
+---> Link do Portal Health Dog: https://healthdog.netlify.app/
 
 Portal web front-end voltado à saúde preventiva, nutrição, comportamento e longevidade canina, oferecendo conteúdos informativos, busca dinâmica de artigos, seção institucional (*Sobre Nós*), formulário de contato e uma newsletter interativa para tutores de cães.
 
